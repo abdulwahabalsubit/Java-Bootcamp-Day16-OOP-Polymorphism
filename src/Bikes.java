@@ -47,9 +47,6 @@ public class Bikes implements Vehicle {
         System.out.println(result);
     }
 
-    @Override
-    public String toString() {
-        return "Bikes{" + "brand='" + brand + '\'' + ", price=" + price + ", hour=" + hour + '}';
-    }
+
 }
 

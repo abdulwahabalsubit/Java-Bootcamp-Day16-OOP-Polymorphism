@@ -8,6 +8,7 @@ void main() {
     Vehicle bike1 = new Bikes();
     Vehicle truck1 = new Trucks();
 
+
     while (true) {
         System.out.println("=========== Vehicle Rental System ===========");
         System.out.println("Select from menu");
@@ -73,6 +74,7 @@ public void displayAllRentedVehicles(List<Vehicle> rentedVehicle) {
     if (!rentedVehicle.isEmpty()) {
         for (Vehicle vehicle : rentedVehicle) {
             System.out.println(vehicle);
+            //
         }
     } else System.out.println("Your list is empty!!!");
     System.out.println();

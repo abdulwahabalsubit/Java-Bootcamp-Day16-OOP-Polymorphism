@@ -44,11 +44,6 @@ public class Trucks implements Vehicle {
         System.out.println(result);
     }
 
-    @Override
-    public String toString() {
-        return "Trucks{" + "type='" + type + '\'' + ", price=" + price + ", week=" + week + '}';
-
-    }
 }
 
 

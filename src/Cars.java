@@ -49,8 +49,5 @@ public class Cars implements Vehicle {
         System.out.println(result);
     }
 
-    @Override
-    public String toString() {
-        return "Cars{" + "model='" + model+ '\'' + ", price=" + price + ", days=" + days  + '}';
-    }
+
 }
